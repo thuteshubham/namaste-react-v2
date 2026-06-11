@@ -1,0 +1,343 @@
+[
+  {
+    "id": 1,
+    "restaurantName": "ABC Restaurants",
+    "rating": 4.5,
+    "cuisines": ["Italian", "Mexican"],
+    "menu": [
+      {
+        "category": "Recommended",
+        "items": [
+          { "itemId": 101, "itemName": "Margherita Pizza", "price": 10.99 },
+          { "itemId": 102, "itemName": "Tacos", "price": 8.99 }
+        ]
+      },
+      {
+        "category": "Spicy",
+        "items": [
+          { "itemId": 103, "itemName": "Diablo Arrabbiata Pasta", "price": 12.99 },
+          { "itemId": 104, "itemName": "Habenero Chicken Wings", "price": 9.50 }
+        ]
+      },
+      {
+        "category": "Dessert",
+        "items": [
+          { "itemId": 105, "itemName": "Classic Tiramisu", "price": 6.99 },
+          { "itemId": 106, "itemName": "Churros with Dulce de Leche", "price": 5.50 }
+        ]
+      },
+      {
+        "category": "Drink",
+        "items": [
+          { "itemId": 107, "itemName": "Red Wine Chianti (Glass)", "price": 8.00 },
+          { "itemId": 108, "itemName": "Classic Margarita", "price": 9.00 }
+        ]
+      },
+      {
+        "category": "Soft Drinks",
+        "items": [
+          { "itemId": 109, "itemName": "Coca-Cola", "price": 2.50 },
+          { "itemId": 110, "itemName": "San Pellegrino Sparkling", "price": 3.50 }
+        ]
+      }
+    ],
+    "promoted": true
+  },
+  {
+    "id": 2,
+    "restaurantName": "XYZ Cuisine",
+    "rating": 4.2,
+    "cuisines": ["Indian", "Chinese"],
+    "menu": [
+      {
+        "category": "Recommended",
+        "items": [
+          { "itemId": 201, "itemName": "Butter Chicken", "price": 12.99 },
+          { "itemId": 202, "itemName": "Fried Rice", "price": 9.99 }
+        ]
+      },
+      {
+        "category": "Spicy",
+        "items": [
+          { "itemId": 203, "itemName": "Schezwan Chilli Chicken", "price": 11.50 },
+          { "itemId": 204, "itemName": "Vindaloo Curry", "price": 13.99 }
+        ]
+      },
+      {
+        "category": "Dessert",
+        "items": [
+          { "itemId": 205, "itemName": "Gulab Jamun with Ice Cream", "price": 4.99 },
+          { "itemId": 206, "itemName": "Fried Ice Cream", "price": 5.99 }
+        ]
+      },
+      {
+        "category": "Drink",
+        "items": [
+          { "itemId": 207, "itemName": "Kingfisher Beer", "price": 6.00 }
+        ]
+      },
+      {
+        "category": "Soft Drinks",
+        "items": [
+          { "itemId": 208, "itemName": "Mango Lassi", "price": 3.99 },
+          { "itemId": 209, "itemName": "Diet Sprite", "price": 2.50 }
+        ]
+      }
+    ],
+    "promoted": false
+  },
+  {
+    "id": 3,
+    "restaurantName": "123 Tasty",
+    "rating": 4.7,
+    "cuisines": ["American", "French"],
+    "menu": [
+      {
+        "category": "Recommended",
+        "items": [
+          { "itemId": 301, "itemName": "Cheeseburger", "price": 11.99 },
+          { "itemId": 302, "itemName": "Croissant", "price": 4.99 }
+        ]
+      },
+      {
+        "category": "Spicy",
+        "items": [
+          { "itemId": 303, "itemName": "Buffalo Jalapeno Burger", "price": 13.50 }
+        ]
+      },
+      {
+        "category": "Dessert",
+        "items": [
+          { "itemId": 304, "itemName": "Crème Brûlée", "price": 7.99 },
+          { "itemId": 305, "itemName": "Chocolate Éclair", "price": 4.50 }
+        ]
+      },
+      {
+        "category": "Drink",
+        "items": [
+          { "itemId": 306, "itemName": "Mimosa", "price": 9.00 },
+          { "itemId": 307, "itemName": "Bordeaux Red Wine", "price": 11.00 }
+        ]
+      },
+      {
+        "category": "Soft Drinks",
+        "items": [
+          { "itemId": 308, "itemName": "Iced Vanilla Latte", "price": 4.50 },
+          { "itemId": 309, "itemName": "Ginger Ale", "price": 2.50 }
+        ]
+      }
+    ],
+    "promoted": false
+  },
+  {
+    "id": 4,
+    "restaurantName": "Foodie Delight",
+    "rating": 4.0,
+    "cuisines": ["Mexican", "Thai", "Japanese"],
+    "menu": [
+      {
+        "category": "Recommended",
+        "items": [
+          { "itemId": 401, "itemName": "Sushi", "price": 14.99 },
+          { "itemId": 402, "itemName": "Pad Thai", "price": 10.99 }
+        ]
+      },
+      {
+        "category": "Spicy",
+        "items": [
+          { "itemId": 403, "itemName": "Tom Yum Soup (Extra Spicy)", "price": 8.99 },
+          { "itemId": 404, "itemName": "Spicy Tuna Roll", "price": 11.99 }
+        ]
+      },
+      {
+        "category": "Dessert",
+        "items": [
+          { "itemId": 405, "itemName": "Matcha Mochi Ice Cream", "price": 5.00 },
+          { "itemId": 406, "itemName": "Flan", "price": 4.50 }
+        ]
+      },
+      {
+        "category": "Drink",
+        "items": [
+          { "itemId": 407, "itemName": "Warm Sake", "price": 10.00 }
+        ]
+      },
+      {
+        "category": "Soft Drinks",
+        "items": [
+          { "itemId": 408, "itemName": "Thai Iced Tea", "price": 4.00 },
+          { "itemId": 409, "itemName": "Mexican Coke (Glass Bottle)", "price": 3.00 }
+        ]
+      }
+    ],
+    "promoted": false
+  },
+  {
+    "id": 5,
+    "restaurantName": "Gourmet Haven",
+    "rating": 3.9,
+    "cuisines": ["Italian", "Spanish"],
+    "menu": [
+      {
+        "category": "Recommended",
+        "items": [
+          { "itemId": 501, "itemName": "Lasagna", "price": 13.99 },
+          { "itemId": 502, "itemName": "Paella", "price": 15.99 }
+        ]
+      },
+      {
+        "category": "Spicy",
+        "items": [
+          { "itemId": 503, "itemName": "Spicy Chorizo Tapas", "price": 9.99 }
+        ]
+      },
+      {
+        "category": "Dessert",
+        "items": [
+          { "itemId": 504, "itemName": "Panna Cotta", "price": 6.50 },
+          { "itemId": 505, "itemName": "Santiago Almond Cake", "price": 7.00 }
+        ]
+      },
+      {
+        "category": "Drink",
+        "items": [
+          { "itemId": 506, "itemName": "Pitcher of Sangria", "price": 19.99 }
+        ]
+      },
+      {
+        "category": "Soft Drinks",
+        "items": [
+          { "itemId": 507, "itemName": "Lemon Soda", "price": 2.50 }
+        ]
+      }
+    ],
+    "promoted": false
+  },
+  {
+    "id": 6,
+    "restaurantName": "Burger King",
+    "rating": 3.5,
+    "cuisines": ["American", "Fast Food"],
+    "menu": [
+      {
+        "category": "Recommended",
+        "items": [
+          { "itemId": 601, "itemName": "Whopper", "price": 7.99 },
+          { "itemId": 602, "itemName": "Fries", "price": 2.99 }
+        ]
+      },
+      {
+        "category": "Spicy",
+        "items": [
+          { "itemId": 603, "itemName": "Spicy Chicken Crisp", "price": 4.99 }
+        ]
+      },
+      {
+        "category": "Dessert",
+        "items": [
+          { "itemId": 604, "itemName": "Hershey's Sundae Pie", "price": 3.29 },
+          { "itemId": 605, "itemName": "Chocolate Milkshake", "price": 3.99 }
+        ]
+      },
+      {
+        "category": "Drink",
+        "items": []
+      },
+      {
+        "category": "Soft Drinks",
+        "items": [
+          { "itemId": 606, "itemName": "Coca-Cola (Large)", "price": 2.89 },
+          { "itemId": 607, "itemName": "Dr Pepper", "price": 2.89 }
+        ]
+      }
+    ],
+    "promoted": false
+  },
+  {
+    "id": 7,
+    "restaurantName": "Indian Khana",
+    "rating": 4.3,
+    "cuisines": ["North Indian", "South Indian", "Marathi"],
+    "menu": [
+      {
+        "category": "Recommended",
+        "items": [
+          { "itemId": 701, "itemName": "Paneer Butter Masala", "price": 11.99 },
+          { "itemId": 702, "itemName": "Dosa", "price": 5.99 },
+          { "itemId": 703, "itemName": "jhunka-bhakari", "price": 5.99 }
+        ]
+      },
+      {
+        "category": "Spicy",
+        "items": [
+          { "itemId": 704, "itemName": "Kolhapuri Chicken Sukka", "price": 14.99 },
+          { "itemId": 705, "itemName": "Misal Pav", "price": 6.99 }
+        ]
+      },
+      {
+        "category": "Dessert",
+        "items": [
+          { "itemId": 706, "itemName": "Puran Poli with Ghee", "price": 4.50 },
+          { "itemId": 707, "itemName": "Shrikhand", "price": 3.99 }
+        ]
+      },
+      {
+        "category": "Drink",
+        "items": [
+          { "itemId": 708, "itemName": "Solkadhi", "price": 2.99 }
+        ]
+      },
+      {
+        "category": "Soft Drinks",
+        "items": [
+          { "itemId": 709, "itemName": "Buttermilk (Taak)", "price": 1.99 },
+          { "itemId": 710, "itemName": "Thums Up", "price": 2.50 }
+        ]
+      }
+    ],
+    "promoted": true
+  },
+  {
+    "id": 8,
+    "restaurantName": "South Indian Khana",
+    "rating": 4.3,
+    "cuisines": ["Tamil", "Kerala", "Marathi"],
+    "menu": [
+      {
+        "category": "Recommended",
+        "items": [
+          { "itemId": 801, "itemName": "Idli Sambar", "price": 6.99 },
+          { "itemId": 802, "itemName": "Vada", "price": 4.99 },
+          { "itemId": 803, "itemName": "mutton bhakri", "price": 15.99 }
+        ]
+      },
+      {
+        "category": "Spicy",
+        "items": [
+          { "itemId": 804, "itemName": "Chettinad Chicken Curry", "price": 13.99 },
+          { "itemId": 805, "itemName": "Andhra Chilli Chicken", "price": 12.50 }
+        ]
+      },
+      {
+        "category": "Dessert",
+        "items": [
+          { "itemId": 806, "itemName": "Payasam", "price": 3.99 }
+        ]
+      },
+      {
+        "category": "Drink",
+        "items": [
+          { "itemId": 807, "itemName": "Toddy (Mock Style)", "price": 4.99 }
+        ]
+      },
+      {
+        "category": "Soft Drinks",
+        "items": [
+          { "itemId": 808, "itemName": "Filter Coffee", "price": 2.49 },
+          { "itemId": 809, "itemName": "Jeera Soda", "price": 2.00 }
+        ]
+      }
+    ],
+    "promoted": false
+  }
+]
